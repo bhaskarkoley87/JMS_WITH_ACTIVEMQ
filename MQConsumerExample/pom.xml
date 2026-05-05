@@ -6,7 +6,7 @@
 	<artifactId>MQConsumerExample</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<properties>
-		<activemq.version>5.15.9</activemq.version>
+		<activemq.version>5.19.6</activemq.version>
 	</properties>
 	<dependencies>
 		<dependency>
